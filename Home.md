@@ -43,11 +43,38 @@ docker search nginx
 3.Docker images
 
 docker images
+![image](https://github.com/user-attachments/assets/7997f703-4fd6-4f5b-ba73-2d50dfc54ec5)
+
+
 docker pull
+
 docker rmi (image name)
+
 docker ps
+
 docker ps -a
+
 docker rm <container_id>
+
+
+4.Docker cleanup
+
+docker system prune
+docker pull nginx
+docker images
+docker run -itd nginx
+docker ps
+-i  (intractive)
+-t  (tty-teletypewriter)
+-d  (detached)
+
+
+5.Docker container
+
+docker stop (container id)
+docker restart
+docker start
+dockers logs
 
 
 
