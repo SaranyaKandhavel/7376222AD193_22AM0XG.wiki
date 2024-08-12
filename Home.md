@@ -30,6 +30,7 @@ docker --help
 2.Docker registry
 
 docker login
+
 ![image](https://github.com/user-attachments/assets/0e530545-0fa8-4c61-82fd-ae0ccedae976)
 
 docker logout
