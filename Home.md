@@ -10,33 +10,33 @@
 4.Then created a account in Docker hub.
 ![image](https://github.com/user-attachments/assets/46241a09-3040-4308-9274-52d288835941)
 
-5.Docker CLI Commands
+##Docker CLI Commands
 
 # Docker General Commands
 
-docker info
+1.docker info
 ![image](https://github.com/user-attachments/assets/798b88d6-d4f3-454c-902b-bf2b00fd5272)
 
 docker system info
 ![image](https://github.com/user-attachments/assets/0473d086-7de1-499e-b68f-9155968a2d7a)
 
-docker version
+2.docker version
 ![image](https://github.com/user-attachments/assets/f71f09ef-7ffc-41cf-9cb6-f2a5ad1b8841)
 
-docker --help
+3.docker --help
 ![image](https://github.com/user-attachments/assets/38926600-e3ff-4def-96ad-38497bdfcfbd)
 
 
 # Docker registry
 
-docker login
+4.docker login
 
 ![image](https://github.com/user-attachments/assets/0e530545-0fa8-4c61-82fd-ae0ccedae976)
 
-docker logout
+5.docker logout
 ![image](https://github.com/user-attachments/assets/8c990582-2a73-4450-b44f-94cc7802fd41)
 
-docker search nginx
+6.docker search nginx
 ![image](https://github.com/user-attachments/assets/ebc75728-52b5-47d3-9a1d-f9f773da7d5a)
 
 
@@ -105,6 +105,52 @@ dockers logs <container id>
 
 docker run -itd -p 7777:80 nginx
 ![image](https://github.com/user-attachments/assets/036af20e-2c50-4e3c-9577-199d649d9b28)
+
+
+docker inspect <image name>
+![image](https://github.com/user-attachments/assets/9ea26067-c381-4a75-9610-41675fd4de43)
+
+docker save -o <image name>.tar image name
+![image](https://github.com/user-attachments/assets/c0f2db9f-0832-46f8-80d0-5bf00c41bacd)
+
+docker load -i imagename.tar
+docker inspect --type=container container container_id
+create container
+docker exec -it imageid /bin/bash
+root/#exe
+create containner docker ps
+docker exec -it conatainer id /bin/bash 
+(give some linux commands)
+exit
+docker rename conatainer name
+docker rename container name new conatiner name
+docker system prune
+docker history image_name
+
+
+
+docker pull friends image
+docker images
+docker run -itd -p 7878:friends port number
+local host:7878/getdetails
+
+##docker compose
+
+docker compose up
+docker compose up -d
+![image](https://github.com/user-attachments/assets/b93e9eff-829e-4d15-ab1e-cba1967c5bcb)
+
+docker compose ps
+![image](https://github.com/user-attachments/assets/7c1f7896-2d4a-41c6-8f79-e378949d19d0)
+
+docker compose restart
+docker compose down
+docker compose logs
+docker compose version
+![image](https://github.com/user-attachments/assets/0e9f1978-e188-4344-b931-6d448bd4fe12)
+
+
+docker compose stop
 
 
 
