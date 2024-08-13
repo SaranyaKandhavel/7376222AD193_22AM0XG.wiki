@@ -42,22 +42,22 @@ docker system info
 
 # Docker images
 
-docker images
+7.docker images
 ![image](https://github.com/user-attachments/assets/2210a42b-dfa8-4e8d-88eb-ae0f5a4271f1)
 
-docker pull
+8.docker pull
 ![image](https://github.com/user-attachments/assets/976eda80-37ab-4011-9128-15c310399d3e)
 
-docker rmi <image name>
+9.docker rmi <image name>
 ![image](https://github.com/user-attachments/assets/69a24a54-37d1-46c3-97cf-718924ce3654)
 
-docker ps
+10.docker ps
 ![image](https://github.com/user-attachments/assets/01c5b653-f4bb-47a5-b317-2bfb480cd3b1)
 
-docker ps -a
+11.docker ps -a
 ![image](https://github.com/user-attachments/assets/a45c201e-d312-47bd-ab28-c632c5a0c4aa)
 
-docker rm <container_id>
+12.docker rm <container_id>
 ![image](https://github.com/user-attachments/assets/d37fa640-ef32-45c6-ab57-46d5d016d691)
 
 
