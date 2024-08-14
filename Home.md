@@ -31,7 +31,7 @@ docker system info
 
 4.docker login
 
-![image](https://github.com/user-attachments/assets/0e530545-0fa8-4c61-82fd-ae0ccedae976)
+![image](https://github.com/user-attachments/assets/cb7f15cb-afa9-4d57-aa10-19efb9cef0fa)
 
 5.docker logout
 ![image](https://github.com/user-attachments/assets/8c990582-2a73-4450-b44f-94cc7802fd41)
@@ -58,12 +58,13 @@ docker system info
 ![image](https://github.com/user-attachments/assets/a45c201e-d312-47bd-ab28-c632c5a0c4aa)
 
 12.docker rm <container_id>
+
 ![image](https://github.com/user-attachments/assets/d37fa640-ef32-45c6-ab57-46d5d016d691)
 
 
 # Docker cleanup
 
-docker system prune
+13.docker system prune
 ![image](https://github.com/user-attachments/assets/fdf41ac7-b10f-477a-8acf-c493cda9a24e)
 
 docker pull nginx
@@ -72,17 +73,20 @@ docker pull nginx
 docker images
 ![image](https://github.com/user-attachments/assets/5ed9ee4d-fdc9-4eef-b8b9-62216578aa1b)
 
-docker run -itd nginx
+14.docker run -itd nginx
 ![image](https://github.com/user-attachments/assets/cbf0a734-0d93-4361-a845-2186ea5508dc)
 
 -i  (interactive)
+
 -t  (TTY-teletypewriter)
+
 -d  (detached)
 
--it  (interactive and TTY mode) - run the container in foreground
+
+15.  -it  (interactive and TTY mode) - run the container in foreground
 ![image](https://github.com/user-attachments/assets/f22daaf4-447a-4ed2-9cf3-6b8f58ed589c)
 
--d  (detached) - runs the container in the background
+16.  -d  (detached) - runs the container in the background
 ![image](https://github.com/user-attachments/assets/724341a6-d624-419c-9704-0e779186db95)
 
 docker ps
@@ -91,48 +95,52 @@ docker ps
 
 # Docker container
 
-docker stop <container id>
+17.docker stop <container id>
 ![image](https://github.com/user-attachments/assets/7187db1e-db25-4c87-967f-8ac6f6a80fa0)
 
-docker restart <container id>
+18.docker restart <container id>
 ![image](https://github.com/user-attachments/assets/b2d5f60b-f46a-4fc5-8826-1ded7336658d)
 
-docker start <container id>
+19.docker start <container id>
 ![image](https://github.com/user-attachments/assets/350aa6a0-644d-4d69-83cf-5fdcf739d9bf)
 
-dockers logs <container id>
+20.dockers logs <container id>
 ![image](https://github.com/user-attachments/assets/00b6c24d-fa30-4003-8ffb-86b4b4a0e32f)
 
-docker run -itd -p 7777:80 nginx
+21.docker run -itd -p 7777:80 nginx
 ![image](https://github.com/user-attachments/assets/036af20e-2c50-4e3c-9577-199d649d9b28)
 
 
-docker inspect <image name>
+22.docker inspect <image name>
 ![image](https://github.com/user-attachments/assets/9ea26067-c381-4a75-9610-41675fd4de43)
 
-docker save -o <image name>.tar image name
+23.docker save -o <image name>.tar image name
 ![image](https://github.com/user-attachments/assets/c0f2db9f-0832-46f8-80d0-5bf00c41bacd)
 
-docker load -i imagename.tar
-docker inspect --type=container container container_id
-create container
-docker exec -it imageid /bin/bash
-root/#exe
-create containner docker ps
-docker exec -it conatainer id /bin/bash 
-(give some linux commands)
-exit
-docker rename conatainer name
-docker rename container name new conatiner name
-docker system prune
-docker history image_name
+24.docker load -i <imagename>.tar
+![image](https://github.com/user-attachments/assets/57f2178d-d50e-44a6-88e6-d639d4aa9a12)
+
+
+25.docker inspect --type=container container <container_id>
+![image](https://github.com/user-attachments/assets/572c5ee1-7efc-4856-b616-df24e97cbf19)
+
+26.docker exec -it <container_name> /bin/bash
+![image](https://github.com/user-attachments/assets/24625f17-d268-4d71-a15a-afc539e075b7)
+
+27.docker exec -it <container_id> /bin/bash 
+![image](https://github.com/user-attachments/assets/298c3bbf-0eb9-4dab-a90b-93abf86b529a)
+
+28.docker rename <container_name> <new_container_name>
+![image](https://github.com/user-attachments/assets/cb6f7d2b-0283-419e-af81-59919210ed93)
+
+29.docker system prune
+![image](https://github.com/user-attachments/assets/ed800419-cbf1-4d05-b256-b0e1ee83b036)
+
+30.docker history <image_name>
+![image](https://github.com/user-attachments/assets/ac57c5e4-d172-4459-8de2-f3172b957b84)
 
 
 
-docker pull friends image
-docker images
-docker run -itd -p 7878:friends port number
-local host:7878/getdetails
 
 ##docker compose
 
@@ -149,8 +157,25 @@ docker compose logs
 docker compose version
 ![image](https://github.com/user-attachments/assets/0e9f1978-e188-4344-b931-6d448bd4fe12)
 
-
 docker compose stop
+
+
+docker pull friends image
+docker images
+docker run -itd -p 7878:friends port number
+local host:7878/getdetails
+
+## Machine learning model
+
+Successfully run a machine learning model Python code in VS Code and then dockerize the application and push it to Docker Hub.
+
+![image](https://github.com/user-attachments/assets/90da896f-0f59-4580-bc31-ca481f29ab8a)
+![image](https://github.com/user-attachments/assets/72dc29df-43c6-4d8f-9656-f59afb392924)
+![image](https://github.com/user-attachments/assets/f6e52b12-0c28-44f8-875f-551de534f9e9)
+![image](https://github.com/user-attachments/assets/77f55780-6722-49ce-bf0d-3701f4660397)
+![image](https://github.com/user-attachments/assets/acb279e1-7f7c-4609-8012-8f9bceca9965)
+
+
 
 
 
