@@ -96,9 +96,11 @@ docker ps
 # Docker container
 
 17.docker stop <container id>
+
 ![image](https://github.com/user-attachments/assets/7187db1e-db25-4c87-967f-8ac6f6a80fa0)
 
 18.docker restart <container id>
+
 ![image](https://github.com/user-attachments/assets/b2d5f60b-f46a-4fc5-8826-1ded7336658d)
 
 19.docker start <container id>
@@ -118,6 +120,7 @@ docker ps
 ![image](https://github.com/user-attachments/assets/c0f2db9f-0832-46f8-80d0-5bf00c41bacd)
 
 24.docker load -i <imagename>.tar
+
 ![image](https://github.com/user-attachments/assets/57f2178d-d50e-44a6-88e6-d639d4aa9a12)
 
 
@@ -140,30 +143,29 @@ docker ps
 ![image](https://github.com/user-attachments/assets/ac57c5e4-d172-4459-8de2-f3172b957b84)
 
 
-
-
 ##docker compose
 
-docker compose up
-docker compose up -d
+1.docker compose up
+2.docker compose up -d
 ![image](https://github.com/user-attachments/assets/b93e9eff-829e-4d15-ab1e-cba1967c5bcb)
 
-docker compose ps
+3.docker compose ps
 ![image](https://github.com/user-attachments/assets/7c1f7896-2d4a-41c6-8f79-e378949d19d0)
 
-docker compose restart
-docker compose down
-docker compose logs
-docker compose version
+4.docker compose restart
+5.docker compose down
+6.docker compose logs
+7.docker compose version
 ![image](https://github.com/user-attachments/assets/0e9f1978-e188-4344-b931-6d448bd4fe12)
 
-docker compose stop
+8.docker compose stop
 
 
 docker pull friends image
 docker images
 docker run -itd -p 7878:friends port number
 local host:7878/getdetails
+
 
 ## Machine learning model
 
