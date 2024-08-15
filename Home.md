@@ -191,6 +191,9 @@ docker ps  -  To List the running Nginx container.
 ![image](https://github.com/user-attachments/assets/ca1fe734-cc6f-414e-a681-b57f1ea54b66)
 
 
+
+![image](https://github.com/user-attachments/assets/ddf0255b-bce6-4f9a-88d7-1aef4b4da4af)
+
 docker pull friends image
 docker images
 docker run -itd -p 7878:friends port number
