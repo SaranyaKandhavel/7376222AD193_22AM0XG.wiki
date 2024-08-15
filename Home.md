@@ -190,23 +190,23 @@ docker ps  -  To List the running Nginx container.
 8.docker compose stop - To stop the running containers without removing them.
 ![image](https://github.com/user-attachments/assets/ca1fe734-cc6f-414e-a681-b57f1ea54b66)
 
+
 # Flask app
- Created a sample flask app and edit the same to showcase my college information(Name, Register_number,etc)
+
+Created a sample flask app and edit the same to showcase my college information(Name, Register_number,etc)
+
 ![image](https://github.com/user-attachments/assets/34639c24-c924-4b62-ae7a-c51839b28285)
 
 Created the docker image for the above-mentioned flask app and run the same view the page in a browser
+
 ![Screenshot 2024-08-15 192730](https://github.com/user-attachments/assets/79806162-31d3-4a80-a9c0-2fcd062e2931)
 ![Screenshot 2024-08-15 193843](https://github.com/user-attachments/assets/c2618851-56b3-40a6-a260-e43d2032902f)
+
 ![Screenshot 2024-08-15 192605](https://github.com/user-attachments/assets/31a4e301-6fc9-49fc-afea-89230f436797)
+
 ![Screenshot 2024-08-15 194034](https://github.com/user-attachments/assets/46585df2-9699-4dd6-9e8e-cfc3f8a081de)
+
 ![Screenshot 2024-08-15 193705](https://github.com/user-attachments/assets/6958ca83-33a8-41ca-8d57-fe0abc0952cf)
-
-
-
-![Screenshot 2024-08-15 193705](https://github.com/user-attachments/assets/9dfd93de-e064-4b27-b959-619d51bfb89e)
-
-
-
 
 
 # Machine learning model
@@ -221,15 +221,7 @@ Successfully run a machine learning model Python code in VS Code and then docker
 
 
 
-![image](https://github.com/user-attachments/assets/ddf0255b-bce6-4f9a-88d7-1aef4b4da4af)
-![image](https://github.com/user-attachments/assets/06f7f133-f8e7-42cf-8983-08241d905700)
-![image](https://github.com/user-attachments/assets/db24ee76-6a5b-4aa2-9f2b-2a04a6c8d7ed)
-![image](https://github.com/user-attachments/assets/30d5fc2a-3504-49a9-9195-706686dd6b47)
 
-
-![image](https://github.com/user-attachments/assets/b76b5711-b5e0-4b11-8531-1bd193560ed6)
-![image](https://github.com/user-attachments/assets/569d7ca7-1210-4efe-a422-e5a02a0d3d5f)
-![image](https://github.com/user-attachments/assets/30d5fc2a-3504-49a9-9195-706686dd6b47)
 
 
 
