@@ -190,6 +190,9 @@ Created a docker-compose file for the above-mentioned flask app and run the same
 ![Screenshot 2024-08-15 192605](https://github.com/user-attachments/assets/31a4e301-6fc9-49fc-afea-89230f436797)
 ![Screenshot 2024-08-15 194034](https://github.com/user-attachments/assets/46585df2-9699-4dd6-9e8e-cfc3f8a081de)
 
+Pull one of my friend’s docker images and verified whether the app is running or not
+![Screenshot 2024-08-15 215205](https://github.com/user-attachments/assets/249d9655-5a87-4f4d-9a6a-6b2cb12358a3)
+
 
 # Docker compose 
 
