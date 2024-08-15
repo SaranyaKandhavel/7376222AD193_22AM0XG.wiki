@@ -229,8 +229,17 @@ Successfully run a machine learning model Python code in VS Code and then docker
 ![image](https://github.com/user-attachments/assets/f6e52b12-0c28-44f8-875f-551de534f9e9)
 ![image](https://github.com/user-attachments/assets/77f55780-6722-49ce-bf0d-3701f4660397)
 ![image](https://github.com/user-attachments/assets/acb279e1-7f7c-4609-8012-8f9bceca9965)
+
+Finally,
 ![image](https://github.com/user-attachments/assets/b12e62c1-9df7-4ead-91c0-90ead7e48539)
 
+ I learned a variety of Docker commands that are essential for managing containers, images, and networks.
+
+ The introduction to Docker Hub was particularly beneficial. 
+
+ Understanding how to push and pull images from Docker Hub allows for seamless collaboration and sharing of Dockerized applications.
+
+ The step-by-step process of dockerizing my application helped me grasp how to package applications effectively.
 
 
 
