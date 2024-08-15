@@ -193,6 +193,14 @@ docker ps  -  To List the running Nginx container.
 
 
 ![image](https://github.com/user-attachments/assets/ddf0255b-bce6-4f9a-88d7-1aef4b4da4af)
+![image](https://github.com/user-attachments/assets/1e09c5fe-bec0-4f82-8414-85e67fc0871d)
+![image](https://github.com/user-attachments/assets/db24ee76-6a5b-4aa2-9f2b-2a04a6c8d7ed)
+![image](https://github.com/user-attachments/assets/06f7f133-f8e7-42cf-8983-08241d905700)
+![image](https://github.com/user-attachments/assets/b76b5711-b5e0-4b11-8531-1bd193560ed6)
+![image](https://github.com/user-attachments/assets/569d7ca7-1210-4efe-a422-e5a02a0d3d5f)
+![image](https://github.com/user-attachments/assets/30d5fc2a-3504-49a9-9195-706686dd6b47)
+
+
 
 docker pull friends image
 docker images
