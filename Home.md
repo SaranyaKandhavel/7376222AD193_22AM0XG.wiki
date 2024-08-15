@@ -190,7 +190,9 @@ docker ps  -  To List the running Nginx container.
 8.docker compose stop - To stop the running containers without removing them.
 ![image](https://github.com/user-attachments/assets/ca1fe734-cc6f-414e-a681-b57f1ea54b66)
 
-
+# Flask app
+ Created a sample flask app and edit the same to showcase my college information(Name, Register_number,etc)
+![image](https://github.com/user-attachments/assets/34639c24-c924-4b62-ae7a-c51839b28285)
 
 ![image](https://github.com/user-attachments/assets/ddf0255b-bce6-4f9a-88d7-1aef4b4da4af)
 ![image](https://github.com/user-attachments/assets/1e09c5fe-bec0-4f82-8414-85e67fc0871d)
