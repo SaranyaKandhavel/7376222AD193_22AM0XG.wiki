@@ -24,7 +24,8 @@
 
 5.Install VSCode and Python and Checked the version of Python
 
-![image](https://github.com/user-attachments/assets/43d674a1-8c2b-4808-a5fd-b18cdef31107)
+![image](https://github.com/user-attachments/assets/8196af80-c93d-4983-be79-d47d431d83fc)
+
 ![image](https://github.com/user-attachments/assets/d1b5d1a6-a92d-4b09-81e2-48e70b31efdf)
 
 
