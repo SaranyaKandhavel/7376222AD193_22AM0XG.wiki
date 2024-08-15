@@ -1,23 +1,28 @@
 1.First created the linked in account with my personal id.
+
 <img width="953" alt="image" src="https://github.com/user-attachments/assets/68707390-0f62-49e8-afa7-c3f76ec5f3a5">
 
 2.Next created the github account with personal id.
+
 ![image](https://github.com/user-attachments/assets/5414ed00-fe99-4f50-84f9-d200e66f2e3b)
 
 3.Created a repository with the name - [7376222AD193_22AM0XG]
+
 ![image](https://github.com/user-attachments/assets/3a40849b-3fde-4327-aaa9-9afd62125faa)
 
 4.Then created a account in Docker hub.
+
 ![image](https://github.com/user-attachments/assets/46241a09-3040-4308-9274-52d288835941)
 
 5.Install VSCode and Python and Checked the version of Python
+
 ![image](https://github.com/user-attachments/assets/43d674a1-8c2b-4808-a5fd-b18cdef31107)
 ![image](https://github.com/user-attachments/assets/d1b5d1a6-a92d-4b09-81e2-48e70b31efdf)
 
 
-## Docker CLI Commands
+# Docker CLI Commands
 
-# Docker System Information
+## Docker System Information
 
 1.docker info - To Display detailed information about the Docker and its environment.
 ![image](https://github.com/user-attachments/assets/798b88d6-d4f3-454c-902b-bf2b00fd5272)
@@ -26,7 +31,7 @@
 ![image](https://github.com/user-attachments/assets/0473d086-7de1-499e-b68f-9155968a2d7a)
 
 
-# Docker Version
+## Docker Version
 
 3.docker version - To Show the Docker versions.
 ![image](https://github.com/user-attachments/assets/f71f09ef-7ffc-41cf-9cb6-f2a5ad1b8841)
@@ -35,7 +40,7 @@
 ![image](https://github.com/user-attachments/assets/38926600-e3ff-4def-96ad-38497bdfcfbd)
 
 
-# Docker registry
+## Docker registry
 
 5.docker login - To Login into a Docker registry (like Docker Hub) to push or pull images.
 
@@ -48,7 +53,7 @@
 ![image](https://github.com/user-attachments/assets/ebc75728-52b5-47d3-9a1d-f9f773da7d5a)
 
 
-# Docker images
+## Docker images
 
 8.docker images  -   To Lists all locally stored Docker images.
 ![image](https://github.com/user-attachments/assets/2210a42b-dfa8-4e8d-88eb-ae0f5a4271f1)
@@ -60,7 +65,7 @@
 ![image](https://github.com/user-attachments/assets/69a24a54-37d1-46c3-97cf-718924ce3654)
 
 
-# Docker containers
+## Docker containers
 
 11.docker ps  -  To List running Docker containers.
 ![image](https://github.com/user-attachments/assets/01c5b653-f4bb-47a5-b317-2bfb480cd3b1)
@@ -73,7 +78,7 @@
 ![image](https://github.com/user-attachments/assets/d37fa640-ef32-45c6-ab57-46d5d016d691)
 
 
-# Running a Docker Container
+## Running a Docker Container
 
 14.docker pull nginx - To Download the Nginx image from Docker Hub.
 ![image](https://github.com/user-attachments/assets/58c6268a-9cd7-440e-badb-9cad81bcce99)
@@ -101,7 +106,7 @@ docker ps  -  To List the running Nginx container.
 ![image](https://github.com/user-attachments/assets/dd508eb3-5d69-4fc9-a2d3-33f19025eeb7)
 
 
-# Docker Container Management
+## Docker Container Management
 
 18.docker stop <container id>  -  To Stop a running Docker container.
 
@@ -131,7 +136,6 @@ docker ps  -  To List the running Nginx container.
 
 ![image](https://github.com/user-attachments/assets/57f2178d-d50e-44a6-88e6-d639d4aa9a12)
 
-
 26.docker inspect --type=container container <container_id>  -  To Show detailed information about a container.
 ![image](https://github.com/user-attachments/assets/572c5ee1-7efc-4856-b616-df24e97cbf19)
 
@@ -145,7 +149,7 @@ docker ps  -  To List the running Nginx container.
 ![image](https://github.com/user-attachments/assets/ac57c5e4-d172-4459-8de2-f3172b957b84)
 
 
-# Docker Cleanup
+## Docker Cleanup
 
 30.docker system prune  - To  Remove unused data like images, containers, networks, and volumes.
 ![image](https://github.com/user-attachments/assets/ed800419-cbf1-4d05-b256-b0e1ee83b036)
@@ -184,7 +188,7 @@ docker run -itd -p 7878:friends port number
 local host:7878/getdetails
 
 
-## Machine learning model
+# Machine learning model
 
 Successfully run a machine learning model Python code in VS Code and then dockerize the application and push it to Docker Hub.
 
