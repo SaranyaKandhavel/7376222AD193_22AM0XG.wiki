@@ -183,12 +183,12 @@ Created the docker image for the above-mentioned flask app and run the same view
 ![Screenshot 2024-08-15 193705](https://github.com/user-attachments/assets/6958ca83-33a8-41ca-8d57-fe0abc0952cf)
 
 
-Create a docker-compose file for the above-mentioned flask app and run the same view of the page in a browser
+
+Created a docker-compose file for the above-mentioned flask app and run the same view of the page in a browser
 
 ![image](https://github.com/user-attachments/assets/82d297b2-e2d0-4d7d-b1f7-ff7c602b3a04)
 ![Screenshot 2024-08-15 192605](https://github.com/user-attachments/assets/31a4e301-6fc9-49fc-afea-89230f436797)
 ![Screenshot 2024-08-15 194034](https://github.com/user-attachments/assets/46585df2-9699-4dd6-9e8e-cfc3f8a081de)
-
 
 
 # Docker compose 
