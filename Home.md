@@ -19,32 +19,32 @@
 
 # Docker System Information
 
-1.docker info
+1.docker info - To Display detailed information about the Docker and its environment.
 ![image](https://github.com/user-attachments/assets/798b88d6-d4f3-454c-902b-bf2b00fd5272)
 
-2.docker system info
+2.docker system info  -  Similar to docker info, but provides more system-level details.
 ![image](https://github.com/user-attachments/assets/0473d086-7de1-499e-b68f-9155968a2d7a)
 
 
 # Docker Version
 
-3.docker version
+3.docker version - To Show the Docker versions.
 ![image](https://github.com/user-attachments/assets/f71f09ef-7ffc-41cf-9cb6-f2a5ad1b8841)
 
-4.docker --help
+4.docker --help  -  To Display help information about the Docker command-line interface (CLI).
 ![image](https://github.com/user-attachments/assets/38926600-e3ff-4def-96ad-38497bdfcfbd)
 
 
 # Docker registry
 
-5.docker login
+5.docker login - To Login into a Docker registry (like Docker Hub) to push or pull images.
 
 ![image](https://github.com/user-attachments/assets/cb7f15cb-afa9-4d57-aa10-19efb9cef0fa)
 
-6.docker logout
+6.docker logout  -  To Logout of the current Docker registry.
 ![image](https://github.com/user-attachments/assets/8c990582-2a73-4450-b44f-94cc7802fd41)
 
-7.docker search nginx
+7.docker search nginx  -  To Searches the Docker Hub registry for images containing the keyword "nginx".
 ![image](https://github.com/user-attachments/assets/ebc75728-52b5-47d3-9a1d-f9f773da7d5a)
 
 
