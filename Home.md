@@ -164,7 +164,34 @@ docker ps  -  To List the running Nginx container.
 ![image](https://github.com/user-attachments/assets/ed800419-cbf1-4d05-b256-b0e1ee83b036)
 
 
-# Docker compose - Created a docker-compose file
+
+# Flask app
+
+Created a sample flask app and edit the same to showcase my college information(Name, Register_number,etc)
+
+![image](https://github.com/user-attachments/assets/34639c24-c924-4b62-ae7a-c51839b28285)
+
+Created the docker image for the above-mentioned flask app and run the same view the page in a browser
+
+![Screenshot 2024-08-15 192730](https://github.com/user-attachments/assets/79806162-31d3-4a80-a9c0-2fcd062e2931)
+![Screenshot 2024-08-15 193843](https://github.com/user-attachments/assets/c2618851-56b3-40a6-a260-e43d2032902f)
+
+![Screenshot 2024-08-15 192605](https://github.com/user-attachments/assets/31a4e301-6fc9-49fc-afea-89230f436797)
+
+![Screenshot 2024-08-15 194034](https://github.com/user-attachments/assets/46585df2-9699-4dd6-9e8e-cfc3f8a081de)
+
+![Screenshot 2024-08-15 193705](https://github.com/user-attachments/assets/6958ca83-33a8-41ca-8d57-fe0abc0952cf)
+
+
+Create a docker-compose file for the above-mentioned flask app and run the same view of the page in a browser
+
+![image](https://github.com/user-attachments/assets/82d297b2-e2d0-4d7d-b1f7-ff7c602b3a04)
+![Screenshot 2024-08-15 192605](https://github.com/user-attachments/assets/31a4e301-6fc9-49fc-afea-89230f436797)
+![Screenshot 2024-08-15 194034](https://github.com/user-attachments/assets/46585df2-9699-4dd6-9e8e-cfc3f8a081de)
+
+
+
+# Docker compose 
 
 1.docker compose up - To Start the services.
 ![Screenshot 2024-08-14 223547](https://github.com/user-attachments/assets/f6a0c815-b1e3-498e-9a92-e7837a811e00)
@@ -189,24 +216,6 @@ docker ps  -  To List the running Nginx container.
 
 8.docker compose stop - To stop the running containers without removing them.
 ![image](https://github.com/user-attachments/assets/ca1fe734-cc6f-414e-a681-b57f1ea54b66)
-
-
-# Flask app
-
-Created a sample flask app and edit the same to showcase my college information(Name, Register_number,etc)
-
-![image](https://github.com/user-attachments/assets/34639c24-c924-4b62-ae7a-c51839b28285)
-
-Created the docker image for the above-mentioned flask app and run the same view the page in a browser
-
-![Screenshot 2024-08-15 192730](https://github.com/user-attachments/assets/79806162-31d3-4a80-a9c0-2fcd062e2931)
-![Screenshot 2024-08-15 193843](https://github.com/user-attachments/assets/c2618851-56b3-40a6-a260-e43d2032902f)
-
-![Screenshot 2024-08-15 192605](https://github.com/user-attachments/assets/31a4e301-6fc9-49fc-afea-89230f436797)
-
-![Screenshot 2024-08-15 194034](https://github.com/user-attachments/assets/46585df2-9699-4dd6-9e8e-cfc3f8a081de)
-
-![Screenshot 2024-08-15 193705](https://github.com/user-attachments/assets/6958ca83-33a8-41ca-8d57-fe0abc0952cf)
 
 
 # Machine learning model
