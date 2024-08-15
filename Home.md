@@ -15,7 +15,7 @@
 ![image](https://github.com/user-attachments/assets/d1b5d1a6-a92d-4b09-81e2-48e70b31efdf)
 
 
-##Docker CLI Commands
+## Docker CLI Commands
 
 # Docker System Information
 
@@ -73,7 +73,7 @@
 ![image](https://github.com/user-attachments/assets/d37fa640-ef32-45c6-ab57-46d5d016d691)
 
 
-#Running a Docker Container
+# Running a Docker Container
 
 14.docker pull nginx - To Download the Nginx image from Docker Hub.
 ![image](https://github.com/user-attachments/assets/58c6268a-9cd7-440e-badb-9cad81bcce99)
@@ -151,7 +151,7 @@ docker ps  -  To List the running Nginx container.
 ![image](https://github.com/user-attachments/assets/ed800419-cbf1-4d05-b256-b0e1ee83b036)
 
 
-##docker compose
+# Docker compose
 
 1.docker compose up - To Start the services.
 ![image](https://github.com/user-attachments/assets/468aef13-8f76-4206-b7eb-a0c974770e81)
