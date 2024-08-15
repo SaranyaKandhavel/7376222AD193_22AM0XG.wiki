@@ -167,10 +167,12 @@ docker ps  -  To List the running Nginx container.
 # Docker compose
 
 1.docker compose up - To Start the services.
-![image](https://github.com/user-attachments/assets/468aef13-8f76-4206-b7eb-a0c974770e81)
+![image](https://github.com/user-attachments/assets/9d35000d-82a5-415c-97cb-d928f0f8a51d)
 
 2.docker compose up -d   -  To Start the services in detached mode.
 ![image](https://github.com/user-attachments/assets/5f8f687b-5cf1-487d-8fa2-e956acf85ff2)
+![image](https://github.com/user-attachments/assets/cd8bd560-c6d0-4976-968d-72762e75ae7e)
+
 
 3.docker compose ps   -  To list all running containers started by Docker Compose.
 ![image](https://github.com/user-attachments/assets/48459ba4-2d41-4037-b57b-e5718934a464)
