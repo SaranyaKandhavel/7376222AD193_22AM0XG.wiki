@@ -10,70 +10,78 @@
 4.Then created a account in Docker hub.
 ![image](https://github.com/user-attachments/assets/46241a09-3040-4308-9274-52d288835941)
 
+5.Install VSCode and Python and Checked the version of Python
+![image](https://github.com/user-attachments/assets/43d674a1-8c2b-4808-a5fd-b18cdef31107)
+![image](https://github.com/user-attachments/assets/d1b5d1a6-a92d-4b09-81e2-48e70b31efdf)
+
+
 ##Docker CLI Commands
 
-# Docker General Commands
+# Docker System Information
 
 1.docker info
 ![image](https://github.com/user-attachments/assets/798b88d6-d4f3-454c-902b-bf2b00fd5272)
 
-docker system info
+2.docker system info
 ![image](https://github.com/user-attachments/assets/0473d086-7de1-499e-b68f-9155968a2d7a)
 
-2.docker version
+
+# Docker Version
+
+3.docker version
 ![image](https://github.com/user-attachments/assets/f71f09ef-7ffc-41cf-9cb6-f2a5ad1b8841)
 
-3.docker --help
+4.docker --help
 ![image](https://github.com/user-attachments/assets/38926600-e3ff-4def-96ad-38497bdfcfbd)
 
 
 # Docker registry
 
-4.docker login
+5.docker login
 
 ![image](https://github.com/user-attachments/assets/cb7f15cb-afa9-4d57-aa10-19efb9cef0fa)
 
-5.docker logout
+6.docker logout
 ![image](https://github.com/user-attachments/assets/8c990582-2a73-4450-b44f-94cc7802fd41)
 
-6.docker search nginx
+7.docker search nginx
 ![image](https://github.com/user-attachments/assets/ebc75728-52b5-47d3-9a1d-f9f773da7d5a)
 
 
 # Docker images
 
-7.docker images
+8.docker images  -   To Lists all locally stored Docker images.
 ![image](https://github.com/user-attachments/assets/2210a42b-dfa8-4e8d-88eb-ae0f5a4271f1)
 
-8.docker pull
+9.docker pull   -  To Download a Docker image from a registry.
 ![image](https://github.com/user-attachments/assets/976eda80-37ab-4011-9128-15c310399d3e)
 
-9.docker rmi <image name>
+10.docker rmi <image name> -  To Remove a Docker image.
 ![image](https://github.com/user-attachments/assets/69a24a54-37d1-46c3-97cf-718924ce3654)
 
-10.docker ps
+
+# Docker containers
+
+11.docker ps  -  To List running Docker containers.
 ![image](https://github.com/user-attachments/assets/01c5b653-f4bb-47a5-b317-2bfb480cd3b1)
 
-11.docker ps -a
+12.docker ps -a   -  To List all Docker containers, including stopped ones.
 ![image](https://github.com/user-attachments/assets/a45c201e-d312-47bd-ab28-c632c5a0c4aa)
 
-12.docker rm <container_id>
+13.docker rm <container_id>    -  To Remove a stopped Docker container.
 
 ![image](https://github.com/user-attachments/assets/d37fa640-ef32-45c6-ab57-46d5d016d691)
 
 
-# Docker cleanup
+#Running a Docker Container
 
-13.docker system prune
-![image](https://github.com/user-attachments/assets/fdf41ac7-b10f-477a-8acf-c493cda9a24e)
-
-docker pull nginx
+14.docker pull nginx - To Download the Nginx image from Docker Hub.
 ![image](https://github.com/user-attachments/assets/58c6268a-9cd7-440e-badb-9cad81bcce99)
 
-docker images
+docker images - To List the downloaded Nginx image.
 ![image](https://github.com/user-attachments/assets/5ed9ee4d-fdc9-4eef-b8b9-62216578aa1b)
 
-14.docker run -itd nginx
+15.docker run -itd nginx   -  To Run the Nginx image as a container in detached mode with interactive and TTY support.
 ![image](https://github.com/user-attachments/assets/cbf0a734-0d93-4361-a845-2186ea5508dc)
 
 -i  (interactive)
@@ -83,82 +91,91 @@ docker images
 -d  (detached)
 
 
-15.  -it  (interactive and TTY mode) - run the container in foreground
+16.  -it  (interactive and TTY mode) - run the container in foreground
 ![image](https://github.com/user-attachments/assets/f22daaf4-447a-4ed2-9cf3-6b8f58ed589c)
 
-16.  -d  (detached) - runs the container in the background
+17.  -d  (detached) - runs the container in the background
 ![image](https://github.com/user-attachments/assets/724341a6-d624-419c-9704-0e779186db95)
 
-docker ps
+docker ps  -  To List the running Nginx container.
 ![image](https://github.com/user-attachments/assets/dd508eb3-5d69-4fc9-a2d3-33f19025eeb7)
 
 
-# Docker container
+# Docker Container Management
 
-17.docker stop <container id>
+18.docker stop <container id>  -  To Stop a running Docker container.
 
 ![image](https://github.com/user-attachments/assets/7187db1e-db25-4c87-967f-8ac6f6a80fa0)
 
-18.docker restart <container id>
+19.docker restart <container id>  -  To Restart a stopped Docker container.
 
 ![image](https://github.com/user-attachments/assets/b2d5f60b-f46a-4fc5-8826-1ded7336658d)
 
-19.docker start <container id>
+20.docker start <container id>   -  To Start a stopped Docker container.
 ![image](https://github.com/user-attachments/assets/350aa6a0-644d-4d69-83cf-5fdcf739d9bf)
 
-20.dockers logs <container id>
+21.dockers logs <container id>  -  To  Show the logs of a container.
 ![image](https://github.com/user-attachments/assets/00b6c24d-fa30-4003-8ffb-86b4b4a0e32f)
 
-21.docker run -itd -p 7777:80 nginx
+22.docker run -itd -p 7777:80 nginx  - To Run Nginx in detached mode, mapping port 80 inside the container to port 7777 on the host.
 ![image](https://github.com/user-attachments/assets/036af20e-2c50-4e3c-9577-199d649d9b28)
 
 
-22.docker inspect <image name>
+23.docker inspect <image name>  -  To Show detailed information about a Docker image.
 ![image](https://github.com/user-attachments/assets/9ea26067-c381-4a75-9610-41675fd4de43)
 
-23.docker save -o <image name>.tar image name
+24.docker save -o <image name>.tar image name  -  To Save an image as a tar archive.
 ![image](https://github.com/user-attachments/assets/c0f2db9f-0832-46f8-80d0-5bf00c41bacd)
 
-24.docker load -i <imagename>.tar
+25.docker load -i <imagename>.tar  -  To Loads an image from a tar archive.
 
 ![image](https://github.com/user-attachments/assets/57f2178d-d50e-44a6-88e6-d639d4aa9a12)
 
 
-25.docker inspect --type=container container <container_id>
+26.docker inspect --type=container container <container_id>  -  To Show detailed information about a container.
 ![image](https://github.com/user-attachments/assets/572c5ee1-7efc-4856-b616-df24e97cbf19)
 
-26.docker exec -it <container_name> /bin/bash
+27.docker exec -it <container_name> /bin/bash  -  To Execute a command (in this case, bash) inside a running container.
 ![image](https://github.com/user-attachments/assets/24625f17-d268-4d71-a15a-afc539e075b7)
 
-27.docker exec -it <container_id> /bin/bash 
-![image](https://github.com/user-attachments/assets/298c3bbf-0eb9-4dab-a90b-93abf86b529a)
-
-28.docker rename <container_name> <new_container_name>
+28.docker rename <container_name> <new_container_name>  -  To Rename a Docker container.
 ![image](https://github.com/user-attachments/assets/cb6f7d2b-0283-419e-af81-59919210ed93)
 
-29.docker system prune
-![image](https://github.com/user-attachments/assets/ed800419-cbf1-4d05-b256-b0e1ee83b036)
-
-30.docker history <image_name>
+29.docker history <image_name>  -  To Show the history of an image, including layers and commands used to build it.
 ![image](https://github.com/user-attachments/assets/ac57c5e4-d172-4459-8de2-f3172b957b84)
+
+
+# Docker Cleanup
+
+30.docker system prune  - To  Remove unused data like images, containers, networks, and volumes.
+![image](https://github.com/user-attachments/assets/ed800419-cbf1-4d05-b256-b0e1ee83b036)
 
 
 ##docker compose
 
-1.docker compose up
-2.docker compose up -d
-![image](https://github.com/user-attachments/assets/b93e9eff-829e-4d15-ab1e-cba1967c5bcb)
+1.docker compose up - To Start the services.
+![image](https://github.com/user-attachments/assets/468aef13-8f76-4206-b7eb-a0c974770e81)
 
-3.docker compose ps
-![image](https://github.com/user-attachments/assets/7c1f7896-2d4a-41c6-8f79-e378949d19d0)
+2.docker compose up -d   -  To Start the services in detached mode.
+![image](https://github.com/user-attachments/assets/5f8f687b-5cf1-487d-8fa2-e956acf85ff2)
 
-4.docker compose restart
-5.docker compose down
-6.docker compose logs
-7.docker compose version
-![image](https://github.com/user-attachments/assets/0e9f1978-e188-4344-b931-6d448bd4fe12)
+3.docker compose ps   -  To list all running containers started by Docker Compose.
+![image](https://github.com/user-attachments/assets/48459ba4-2d41-4037-b57b-e5718934a464)
 
-8.docker compose stop
+4.docker compose restart  -  To restart all services.
+![image](https://github.com/user-attachments/assets/cc92f7a0-23c9-4480-a793-23c65e663679)
+
+5.docker compose down  -  To stop and remove all the containers, networks, and volumes defined in your docker-"compose.yml".
+![image](https://github.com/user-attachments/assets/668a650d-fde4-4010-bcc8-d99e92424e6d)
+
+6.docker compose logs - To view the logs for all the services.
+![image](https://github.com/user-attachments/assets/9ec2f4c5-37f3-4d00-8626-6f39f7beb729)
+
+7.docker compose version - To check the version of Docker Compose installed on my system.
+![image](https://github.com/user-attachments/assets/72e2cba2-fb2d-4241-9aaf-8436f8768f56)
+
+8.docker compose stop - To stop the running containers without removing them.
+![image](https://github.com/user-attachments/assets/ca1fe734-cc6f-414e-a681-b57f1ea54b66)
 
 
 docker pull friends image
