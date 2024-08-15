@@ -230,6 +230,10 @@ Successfully run a machine learning model Python code in VS Code and then docker
 ![image](https://github.com/user-attachments/assets/77f55780-6722-49ce-bf0d-3701f4660397)
 ![image](https://github.com/user-attachments/assets/acb279e1-7f7c-4609-8012-8f9bceca9965)
 
+
+
+
+
 Finally,
 ![image](https://github.com/user-attachments/assets/b12e62c1-9df7-4ead-91c0-90ead7e48539)
 
